@@ -20,8 +20,12 @@ Currently in AI Strategy & Market Intelligence at Siemens Energy, based in Leipz
 |---|---|
 | [MarketGap Scout](https://github.com/ad1tyagupta/marketgap_scout) | Turns any coding agent into a market research analyst. Mines Reddit, YouTube, and review sites for market gaps, every claim backed by a real quote and a checked source link. |
 | [Wattlas](https://wattlas.vercel.app) | Global energy-demand radar. 197 countries, daily automated refresh. Live product, source is private. |
-| [LeadIn](https://github.com/ad1tyagupta/LeadIn) | Local lead-research app with relevance scoring and AI-personalized outreach. Runs entirely on your machine. |
+| [Perfect Slides](https://github.com/ad1tyagupta/Perfect_Slides) | Give your coding agent a topic or research and get a finished slide deck, in HTML or editable PowerPoint. |
+| [unbloat](https://github.com/ad1tyagupta/unbloat) | Free up space and switch off bloatware on an Android phone from your computer. You approve every step. |
+| [LeadIn](https://github.com/ad1tyagupta/LeadIn) | Finds and scores LinkedIn leads on your own computer, then writes a ready-made prompt for each outreach message. |
 | [ApplyAI](https://github.com/ad1tyagupta/apply-ai) | Fact-grounded job-application workspace for agentic coding tools. |
+| [Webcam Games](https://webcam-games.vercel.app) | Four browser games you play with your hands through a webcam. [Code](https://github.com/ad1tyagupta/Webcam-Games). |
+| [Paper Pilots](https://paper-pilots-two.vercel.app) | A 3D paper-plane dogfight in an office, in the browser. [Code](https://github.com/ad1tyagupta/Paper-Pilots). |
 | [Overclock](https://overclock-five.vercel.app/) | Product brand and website concept: storytelling, design direction, front-end execution. |
 
 Much of my AI and market intelligence work is confidential or anonymized, so GitHub shows only part of it. The fuller picture, with the constraints and the numbers, is at **[adi-builds.com/work](https://adi-builds.com/work)**.
